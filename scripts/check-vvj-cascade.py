@@ -534,7 +534,7 @@ def main():
     lane_default = os.path.dirname(os.path.dirname(HERE))
     ap.add_argument('--lane', default=lane_default, help='directory holding solo/ and solo_utilities/ (optional)')
     ap.add_argument('--vvj', default=None, help='directory holding the VVJ repos (default: --lane)')
-    ap.add_argument('--olivero', default=os.path.expanduser('~/Sites/d11/web/core/themes/olivero'))
+    ap.add_argument('--olivero', default=os.path.expanduser('~/Sites/workbench/d11/web/core/themes/olivero'))
     grp = ap.add_mutually_exclusive_group()
     grp.add_argument('--rev', default=None, help='git revision of the VVJ repos to compare against (default HEAD)')
     grp.add_argument('--before', default=None, help='directory laid out like the lane (DIR/vvj_core, DIR/vvja ...) to compare against')

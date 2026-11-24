@@ -57,7 +57,13 @@
    * the light and dark inks, here the ground and the text of the region.
    * Used only where a contrast floor holds whatever the region is: the stage.
    */
-  --vvj-theme-primary: var(--vvj-theme-heading);
+  /* Primary is the scheme's brand color, so the stage (number tiles, glass,
+     dark panels) carries the site's own color instead of a neutral gray taken
+     from region text. Predefined schemes set --w3css-scheme-dark-background;
+     custom schemes (Harbor Blue and others) set --w3css-custom-header-background;
+     53 of 58 schemes set --w3css-scheme-keyframe-border. Region text stays
+     the last fallback. The stage caps lightness at 0.4, so contrast holds. */
+  --vvj-theme-primary: var(--w3css-scheme-dark-background, var(--w3css-custom-header-background, var(--w3css-scheme-keyframe-border, var(--vvj-theme-heading))));
   --vvj-theme-secondary: var(--vvj-theme-link);
   --vvj-theme-accent: var(--vvj-theme-link-hover);
   --vvj-theme-ink-light: var(--vvj-theme-bg);
