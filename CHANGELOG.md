@@ -8,7 +8,9 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-## [2.0.1] (UNRELEASED)
+## [Unreleased]
+
+### Changed
 
 - Accessibility: the focus trap skips hidden, inert and roving (tabindex -1) controls, reads the controls on every Tab, takes the opener from the caller and removes its listener on release; Left and Right swap on right-to-left pages in keyboard navigation; a segmented control moves its Tab stop on click; the VVJ AI brief panel is a named region, announces itself, returns focus to the format select when closed from inside, and its separator text passes 4.5:1.
 - VVJ Patterns has a W3CSS bridge: the W3CSS theme and its sub-themes give the Patterns their `--r-text`, `--r-background` and `--r-border` colors.
@@ -16,6 +18,10 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - VVJ Patterns Solo bridge reads the current Solo region color names first and the 1.x short names second, so it keeps its colors on current Solo.
 - Extend and Appearance pages: every module and theme description is a short, professional statement that begins with a verb; credits, links and version notes moved out of the info files.
 - VVJ logo in a header on the VVJ AI page (vvj_core_ai).
+- Text follows the drupal.org standards: the module description begins with a verb, settings titles are in sentence case, the reserved-identifier error no longer says "Please", comments use American spelling, and the README has its project and issue queue links.
+- Element base: `Drupal.Vvj.ownWidth()` and `Drupal.Vvj.watchOwnWidth()` now live here, so vvjb, vvjf, vvjp and vvjr share one copy of the Pattern-width helpers. Behavior is unchanged.
+- JavaScript follows Drupal core's ESLint and Prettier rules. As in core's own JavaScript, files no longer start with `'use strict';`.
+- Code style: JavaScript and CSS follow Drupal core's ESLint, Stylelint and Prettier rules, and the spell-check job passes with a project word file. Rendering and behavior are unchanged.
 
 ### Added
 
@@ -23,9 +29,7 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - `scripts/check-vvj-bridges.py` and a `vvj-bridges` CI job: fail on a bridge library with `dependencies`, a module bridge token its Pattern base never declares, or a shared `--vvj-theme-*` role missing from one of the two bridges.
 - `vvj_patterns` bridges: three new shared roles (`--vvj-theme-active-bg`, `--vvj-theme-active-text`, `--vvj-theme-control-line`) so module bridges never spell `--r-*` names.
 - **Patterns theme bridges**: under Solo or APEX (or a sub-theme of either), `vvj_patterns` loads a bridge that takes the Pattern colors from the theme region the Pattern sits in, with lighter, darker and see-through shades mixed from those colors. Every other theme keeps the black-and-white look.
-
 - **Patterns**: two new sub-modules. `vvj_patterns` is the shared base for the ready-made designs each VVJ format ships: it reads each format's `patterns/<id>/pattern.yml` and adds a "Patterns" section with a "Pattern" select to the format settings. `vvj_patterns_demo` is optional example content: a "VVJ Slide" content type, five demo slides with pictures, and example views with one page per Pattern.
-
 - **`vvj_core_ai`**: optional AI sub-module: **Build a VVJ view with AI** on the
   Views admin page. Choose a format, a content type, fields or a view mode (only
   where the format keeps one, asked of the format, not a list) and how many;
@@ -36,13 +40,6 @@ Versioning](https://semver.org/spec/v2.0.0.html).
   `vvj_core_ai.briefs`. Requires `drupal/ai`; the parent module does not.
   Replaces the chat tools and agent of the first draft (unreleased), removed on
   2026-09-27.
-
-### Changed
-
-- Text follows the drupal.org standards: the module description begins with a verb, settings titles are in sentence case, the reserved-identifier error no longer says "Please", comments use American spelling, and the README has its project and issue queue links.
-- Element base: `Drupal.Vvj.ownWidth()` and `Drupal.Vvj.watchOwnWidth()` now live here, so vvjb, vvjf, vvjp and vvjr share one copy of the Pattern-width helpers. Behavior is unchanged.
-- JavaScript follows Drupal core's ESLint and Prettier rules. As in core's own JavaScript, files no longer start with `'use strict';`.
-- Code style: JavaScript and CSS follow Drupal core's ESLint, Stylelint and Prettier rules, and the spell-check job passes with a project word file. Rendering and behavior are unchanged.
 
 ### Fixed
 
@@ -55,8 +52,21 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Patterns: under Solo and APEX, muted words (`--vvj-muted`) mix 15% of the ground into the text instead of 30%, so they keep a 4.5:1 contrast (measured 3.58:1 before, 5.0:1 after on apex_theme).
 - The foundation and accessibility layers named the 3D carousel `vvjc-carousel-3d`, a tag vvjc never prints; they now use `vvjc-carousel`, so vvjc gets the same container setup, focus ring and visually-hidden rules as the other VVJ elements.
 - VVJ Patterns demo: the Stage, Spotlight and Cards example pages show 5, 6 and 8 slides, the most each Pattern is designed for (its pattern.yml), so extra content no longer squeezes them.
-
 - `scripts/check-vvj-motion.py`: a deliberate style-write-then-read can be allowed with `// vvj-motion: allow (d) <reason>` on the function's first line; a marker without a reason still warns (two self-test cases).
+- The AI brief and the demo stage remove their event listeners when Drupal detaches the behavior, so content replaced by Ajax no longer leaves listeners behind.
+
+## [2.0.1 to 2.0.2] (last release 2026-10-11)
+
+
+
+
+
+
+
+
+### Fixed
+
+
 
 - **v1 → v2 conversion, and an upgrade audit that tells the truth.** A real v1
   database showed VVJ views keeping their v1 option shapes: numbers stored as
@@ -85,7 +95,6 @@ Versioning](https://semver.org/spec/v2.0.0.html).
   uses `text_long`.
 - Four README table rows that had been truncated mid-sentence at exactly 80
   characters, restored from git history.
-- The AI brief and the demo stage remove their event listeners when Drupal detaches the behavior, so content replaced by Ajax no longer leaves listeners behind.
 
 ### Changed
 
