@@ -10,6 +10,11 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.1.0] — 2026-11-27
+
+First release from the new `2.1.x` branch. Covers everything since 2.0.2, the
+last published release.
+
 ### Changed
 
 - Accessibility: the focus trap skips hidden, inert and roving (tabindex -1) controls, reads the controls on every Tab, takes the opener from the caller and removes its listener on release; Left and Right swap on right-to-left pages in keyboard navigation; a segmented control moves its Tab stop on click; the VVJ AI brief panel is a named region, announces itself, returns focus to the format select when closed from inside, and its separator text passes 4.5:1.
