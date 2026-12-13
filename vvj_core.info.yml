@@ -1,6 +1,6 @@
 name: 'VVJ Core'
 type: module
-description: 'Provides the shared foundation for the VVJ Views display formats; installed automatically with any VVJ module.'
+description: 'Provides the shared foundation for the VVJ Views display formats; installed automatically with any VVJ module. <a href="https://docs.flashwebcenter.com/vvj-core">Documentation</a>, <a href="https://apex.flashwebcenter.com/projects/vvj">Live demo</a>'
 core_version_requirement: ^11.3 || ^12
 package: VVJ
 php: 8.3
