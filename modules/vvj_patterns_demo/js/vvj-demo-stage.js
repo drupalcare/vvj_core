@@ -12,6 +12,11 @@
  * It only writes classes and custom properties on the view's own wrapper
  * (.vvj-demo-stage). The width is the viewport without its scrollbar
  * (documentElement.clientWidth), so the stage never causes sideways scroll.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 
 ((Drupal, once) => {

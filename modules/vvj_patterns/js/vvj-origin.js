@@ -8,6 +8,9 @@
  * CSS reads them, for example as the center of a clip-path circle.
  *
  * @license SPDX-License-Identifier: GPL-2.0-or-later
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
  */
 
 ((Drupal) => {

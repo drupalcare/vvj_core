@@ -8,6 +8,13 @@
  * shared — the two projects ship no common code — and renamed: the format
  * select drives it instead of the section select, and it keeps its own
  * remembered switches.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Object} drupalSettings
+ *   Settings passed from the server to the page.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 
 ((Drupal, drupalSettings, once) => {

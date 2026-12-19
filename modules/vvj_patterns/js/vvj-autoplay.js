@@ -13,6 +13,9 @@
  * which would announce a second, contradicting state (WCAG 4.1.2).
  *
  * @license SPDX-License-Identifier: GPL-2.0-or-later
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
  */
 
 ((Drupal) => {

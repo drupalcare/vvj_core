@@ -26,6 +26,7 @@
    * Move focus between siblings in a NodeList based on keyboard input.
    *
    * @param {KeyboardEvent} event
+   *   The keydown event.
    * @param {NodeListOf<HTMLElement>|HTMLElement[]} items
    *   Focusable items in document order.
    * @param {number} currentIndex

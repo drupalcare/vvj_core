@@ -61,7 +61,9 @@
    * Update the URL hash to reflect an open panel — without scroll jump.
    *
    * @param {string} prefix
+   *   The widget kind used in the hash, such as 'accordion' or 'tabs'.
    * @param {string} identifier
+   *   The widget's deep-link id; nothing is written when it is empty.
    * @param {number} panelIndex
    *   1-based.
    */
