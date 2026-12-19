@@ -417,6 +417,7 @@
         this.emit('ready');
       } catch (err) {
         const tag = this.tagName.toLowerCase();
+        // eslint-disable-next-line no-console
         console.error(`[vvj] hydration failed for <${tag}>`, err);
       }
     }
