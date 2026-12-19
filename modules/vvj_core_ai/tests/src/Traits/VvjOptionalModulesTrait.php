@@ -60,7 +60,7 @@ trait VvjOptionalModulesTrait {
    */
   protected function skipUnlessModuleAvailable(string $module, string $because): void {
     if (self::$availableModules === NULL) {
-      // FALSE disables the file cache. It is not an optimisation choice: the
+      // FALSE disables the file cache. It is not an optimization choice: the
       // cache needs a prefix that FileCacheFactory only has once a site has
       // booted, and this runs before parent::setUp(). Measured — with the
       // default it throws "Required prefix configuration is missing".

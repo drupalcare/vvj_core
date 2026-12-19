@@ -90,7 +90,7 @@ final class VvjTestStyle extends VvjStylePluginBase {
 
     $form['test_group'] = [
       '#type' => 'details',
-      '#title' => new TranslatableMarkup('Behaviour settings'),
+      '#title' => new TranslatableMarkup('Behavior settings'),
       'test_speed' => [
         '#type' => 'number',
         '#title' => new TranslatableMarkup('Speed'),

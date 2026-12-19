@@ -222,7 +222,7 @@
             facts.push([Drupal.t('About:'), brief.good_for]);
           }
 
-          facts.forEach((fact, index) => {
+          facts.forEach(([label, text], index) => {
             if (index > 0) {
               const separator = document.createElement('span');
               separator.className = 'vvj-ai-brief__sep';
@@ -235,9 +235,9 @@
 
             const key = document.createElement('span');
             key.className = 'vvj-ai-brief__key';
-            key.textContent = fact[0];
+            key.textContent = label;
             about.appendChild(key);
-            about.appendChild(document.createTextNode(` ${fact[1]} `));
+            about.appendChild(document.createTextNode(` ${text} `));
           });
 
           // ROWS TWO AND THREE. The first line of the practices is the

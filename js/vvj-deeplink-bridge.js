@@ -40,7 +40,7 @@
     const hashPrefix = `#${prefix}-${identifier}-`;
 
     const tryOpenFromHash = () => {
-      const hash = window.location.hash;
+      const { hash } = window.location;
       if (!hash || !hash.startsWith(hashPrefix)) {
         return;
       }

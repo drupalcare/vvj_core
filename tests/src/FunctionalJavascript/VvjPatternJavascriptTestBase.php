@@ -72,7 +72,7 @@ abstract class VvjPatternJavascriptTestBase extends WebDriverTestBase {
     // This method used to run AFTER installOptionalConfig(), so at the moment
     // the installer looked, the field did not exist, the view was skipped as
     // having unmet dependencies, and those four subclasses then failed on
-    // `assert($view !== NULL)` — never reaching the behaviour they were written
+    // `assert($view !== NULL)` — never reaching the behavior they were written
     // to test. The other six patterns pass because their views need no image.
     if ($this->vvjRequiresArticleImageField()) {
       $this->vvjEnsureArticleFieldImage();

@@ -190,7 +190,7 @@
         // a jQuery-only event, but always writes the offsets to the root's
         // inline style, so watch that and refit when they move.
         const displaceKey = () => {
-          const style = document.documentElement.style;
+          const { style } = document.documentElement;
           return `${style.getPropertyValue('--drupal-displace-offset-left')}|${style.getPropertyValue('--drupal-displace-offset-right')}`;
         };
         let lastDisplace = displaceKey();

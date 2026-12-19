@@ -179,6 +179,7 @@ final class ViewCreatorTest extends KernelTestBase {
    * A format this site does not have is refused, naming what it does have.
    */
   public function testAnUninstalledFormatIsRefusedByName(): void {
+    // cspell:disable-next-line
     $result = $this->creator->create(new ViewRequest('node', 'article', 'vvjs', 'Slideshow please', ['title']));
 
     self::assertFalse($result['created']);

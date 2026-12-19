@@ -175,7 +175,7 @@
     }
     let timer = 0;
     const observer = new ResizeObserver((entries) => {
-      const width = entries[entries.length - 1].contentRect.width;
+      const { width } = entries[entries.length - 1].contentRect;
       if (width <= 0) {
         return;
       }

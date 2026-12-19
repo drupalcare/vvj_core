@@ -63,7 +63,7 @@ final class VvjaFormatRegistryTest extends KernelTestBase {
     // actual shipped format.
     $this->skipUnlessModuleAvailable(
       'vvja',
-      'The vvjtest fixture covers the same registry behaviour; this class additionally '
+      'The vvjtest fixture covers the same registry behavior; this class additionally '
       . 'checks a real shipped format.',
     );
 

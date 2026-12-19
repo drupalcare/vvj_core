@@ -16,7 +16,7 @@ use Drupal\vvj_core\Constants\ValidationBounds;
 use Psr\Log\LoggerInterface;
 
 /**
- * Centralised `[vvjX:field]` token resolution for every VVJ pattern.
+ * Centralized `[vvjX:field]` token resolution for every VVJ pattern.
  *
  * Each VVJ pattern declares its own token namespace (`vvja`, `vvjs`,
  * etc.). v1 modules each shipped near-identical `<module>_tokens()`
