@@ -199,6 +199,7 @@
      * Examples: 'vvja', 'vvjb', 'vvjs', 'vvjt'.
      *
      * @return {string}
+     *   The pattern slug, such as 'vvja'.
      */
     static get patternSlug() {
       throw new Error(
@@ -211,6 +212,7 @@
      * trigger reactive behavior. Default is empty.
      *
      * @return {string[]}
+     *   The attribute names to observe; empty by default.
      */
     static get observedAttributes() {
       return [];
@@ -300,6 +302,7 @@
      * Pass to every `addEventListener` as `{ signal: this.signal }`.
      *
      * @return {AbortSignal}
+     *   The signal of this element's current AbortController.
      */
     get signal() {
       if (!this._abortController) {
@@ -313,6 +316,7 @@
      * Subclasses check this before triggering any animation/transition.
      *
      * @return {boolean}
+     *   TRUE when the user prefers reduced motion.
      */
     get reducedMotion() {
       return Drupal.Vvj.reducedMotion();
@@ -322,6 +326,7 @@
      * `true` once `onHydrate()` has run (and until disconnect).
      *
      * @return {boolean}
+     *   TRUE once onHydrate() has run, until disconnect.
      */
     get hydrated() {
       return this._isHydrated;

@@ -90,6 +90,7 @@
      * `-1` in a right-to-left strip, else `1`.
      *
      * @return {number}
+     *   -1 when the strip is right-to-left, otherwise 1.
      */
     get direction() {
       return getComputedStyle(this.strip).direction === 'rtl' ? -1 : 1;
@@ -99,6 +100,7 @@
      * Whether the strip is closed to user scrolling (overflow-x hidden or clip).
      *
      * @return {boolean}
+     *   TRUE when the strip's overflow-x is hidden or clip.
      */
     get swipeable() {
       const { overflowX } = getComputedStyle(this.strip);
