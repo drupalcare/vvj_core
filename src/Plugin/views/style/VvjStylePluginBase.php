@@ -630,9 +630,9 @@ abstract class VvjStylePluginBase extends StylePluginBase {
           <li><code>{{ body }}</code> ➜ <code>[@slug:body:plain]</code></li>
         </ul>
         <p>These tokens offer safe and flexible field output for dynamic headings, summaries, and fallback messages in @upper-enabled Views.</p>', [
-          '@slug' => $slug,
-          '@upper' => strtoupper($slug),
-        ]),
+        '@slug' => $slug,
+        '@upper' => strtoupper($slug),
+      ]),
     ];
   }
 
