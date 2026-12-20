@@ -194,6 +194,8 @@
   };
 
   Drupal.Vvj.ElementBase = class VvjElementBase extends HTMLElement {
+    // Abstract: the base throws, every subclass returns its slug.
+    // eslint-disable-next-line jsdoc/require-returns-check
     /**
      * The pattern's slug — must be declared by every subclass.
      * Examples: 'vvja', 'vvjb', 'vvjs', 'vvjt'.
